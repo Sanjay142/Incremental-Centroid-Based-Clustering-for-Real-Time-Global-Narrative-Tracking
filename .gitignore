@@ -1,0 +1,6 @@
+papers/
+*.pdf
+.env
+__pycache__
+*.tex
+.claude
